@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="is">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HEIMASIDUR / NOTENDUR</title>
+    <meta
+      name="description"
+      content="Distinctive notendamiðuð heimasíða með dramatískri uppsetningu, hreyfingu og gagnvirkum einingum."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=IBM+Plex+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top">HEIMA//NOT</a>
+      <nav class="site-nav" aria-label="Aðalleiðsögn">
+        <a href="#yfirlit">Yfirlit</a>
+        <a href="#straumur">Straumur</a>
+        <a href="#verkfaeri">Verkfæri</a>
+      </nav>
+      <button class="edge-button" id="contrast-toggle" type="button" aria-pressed="false">
+        Hátt kontrast
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero reveal" id="yfirlit">
+        <p class="kicker">NOTENDAMIÐJUÐ HEIMASÍÐA</p>
+        <h1>
+          Stjórnstöð sem
+          <span class="accent-block">lítur út eins og ákvörðun</span>
+          en ekki sjálfgefin sniðmátssíða.
+        </h1>
+        <p class="lead">
+          Heimasíða sem blandar hráum iðnaðarblæ, skörpum litum og skýrum upplýsingum.
+          Hönnuð fyrir notendur sem vilja ná utan um stöðuna á sekúndubroti.
+        </p>
+        <div class="hero-metrics" role="list" aria-label="Lykilmælikvarðar">
+          <article class="metric" role="listitem">
+            <p class="metric-label">Virkir notendur</p>
+            <p class="metric-value" data-count="4821">0</p>
+          </article>
+          <article class="metric" role="listitem">
+            <p class="metric-label">Afgreidd erindi</p>
+            <p class="metric-value" data-count="13288">0</p>
+          </article>
+          <article class="metric" role="listitem">
+            <p class="metric-label">Viðbragðstími</p>
+            <p class="metric-value"><span data-count="84">0</span> ms</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stream reveal" id="straumur">
+        <div class="section-head">
+          <h2>Atburðastraumur</h2>
+          <p id="reykjavik-time" aria-live="polite">Reykjavík: --:--:--</p>
+        </div>
+        <div class="stream-grid">
+          <article class="stream-card">
+            <h3>Innskráningar</h3>
+            <p>+16% frá síðustu viku</p>
+            <div class="spark spark-a" aria-hidden="true"></div>
+          </article>
+          <article class="stream-card">
+            <h3>Viðvaranir</h3>
+            <p>2 opnar, 11 leystar í dag</p>
+            <div class="spark spark-b" aria-hidden="true"></div>
+          </article>
+          <article class="stream-card">
+            <h3>Nýir reikningar</h3>
+            <p>73 skráningar síðustu 24 klst.</p>
+            <div class="spark spark-c" aria-hidden="true"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tools reveal" id="verkfaeri">
+        <div class="section-head">
+          <h2>Flýtiverkfæri</h2>
+          <p>Veldu svið til að stilla borðið</p>
+        </div>
+        <div class="chip-group" role="tablist" aria-label="Svið">
+          <button class="chip is-active" type="button" role="tab" data-target="uthlutun" aria-selected="true">
+            Úthlutun
+          </button>
+          <button class="chip" type="button" role="tab" data-target="eftirlit" aria-selected="false">
+            Eftirlit
+          </button>
+          <button class="chip" type="button" role="tab" data-target="stuðningur" aria-selected="false">
+            Stuðningur
+          </button>
+        </div>
+        <article class="tool-panel" id="tool-panel" tabindex="-1">
+          <h3 id="panel-title">Úthlutun: Raða forgangsmálum</h3>
+          <p id="panel-copy">
+            Sjálfvirk röðun byggð á opnum verkum, alvarleikastigi og tiltækum teymum.
+            Dragðu aðgerðir upp eða niður til að endurraða.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <p>HEIMASIDUR / NOTENDUR</p>
+      <p class="footer-note">Byggt með skýrum litamálum, djörfu leturvali og raunverulegri gagnvirkni.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
