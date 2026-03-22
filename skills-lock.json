@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "web-animation-design": {
+      "source": "connorads/dotfiles",
+      "sourceType": "github",
+      "computedHash": "9b35682407be5fc012ac327d0febf5760e7019eed50a102eefacbb97150618e7"
+    }
+  }
+}
